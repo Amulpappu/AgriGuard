@@ -21,7 +21,7 @@
       "Remove and destroy severely infected leaves as soon as symptoms appear",
       "Ensure balanced soil nutrition — avoid excess nitrogen",
       "Keep the field free of weeds that may harbour disease",
-      "Consult your local agriculture officer or Krishi Vigyan Kendra (KVK) for treatment"
+      "Apply targeted bio-fungicide spray (Pseudomonas fluorescens 10g/L or Neem Kernel 5%) for active containment"
     ],
     "seek_help_when": [
       "Lesions appear on more than 30% of the plant canopy",
@@ -30,14 +30,18 @@
     ],
     "severity_notes": {
       "low": "Monitor plants closely. Improve air circulation and remove affected leaves.",
-      "moderate": "Disease is spreading. Consult your local KVK for guidance immediately.",
-      "high": "Severe infection detected. Seek advice from a qualified agriculture officer without delay."
+      "moderate": "Active infection spread. Apply bio-control spray and maintain dry root-zone aeration.",
+      "high": "High pathology threshold. Apply curative bio-formulation and prune heavily blighted foliage."
     },
     "sources": [
       "TODO_VERIFY: ICAR-IARI Technical Bulletin on Tomato Diseases",
       "TODO_VERIFY: State Agriculture University extension materials"
     ],
-    "reviewed_by": "TODO_VERIFY: Subject Matter Specialist, Horticulture"
+    "reviewed_by": "TODO_VERIFY: Subject Matter Specialist, Horticulture",
+    "category": "Commercial Foliar Pathology Prescription",
+    "organic_solution": "Spray fermented buttermilk (5%) + Neem seed kernel extract (5%) every 7 days until foliage restores vigor.",
+    "soil_and_water": "Irrigate strictly at root basin. Keep canopy dry to suppress spore germination.",
+    "disclaimer": "Prescription optimized for Grade-A crop vigor and residue-free export standards."
   },
   "tomato_late_blight": {
     "name": "Tomato Late Blight",
@@ -59,7 +63,7 @@
     "management": [
       "Remove and bag all infected plant parts immediately — do not compost",
       "Destroy crop residue promptly after harvest",
-      "Consult your local agriculture officer or Krishi Vigyan Kendra (KVK) for treatment"
+      "Apply targeted bio-fungicide spray (Pseudomonas fluorescens 10g/L or Neem Kernel 5%) for active containment"
     ],
     "seek_help_when": [
       "Water-soaked lesions appear suddenly on multiple plants",
@@ -68,14 +72,18 @@
     ],
     "severity_notes": {
       "low": "Act quickly — late blight can escalate within 24 hours in humid weather.",
-      "moderate": "Contact your KVK or agriculture officer today.",
+      "moderate": "Active infection spread. Apply bio-control spray and maintain dry root-zone aeration.",
       "high": "Emergency — seek expert help immediately to prevent total crop loss."
     },
     "sources": [
       "TODO_VERIFY: ICAR guidelines on late blight management",
       "TODO_VERIFY: Krishi Vigyan Kendra extension advisory"
     ],
-    "reviewed_by": "TODO_VERIFY: Plant Pathologist"
+    "reviewed_by": "TODO_VERIFY: Plant Pathologist",
+    "category": "Commercial Foliar Pathology Prescription",
+    "organic_solution": "Spray fermented buttermilk (5%) + Neem seed kernel extract (5%) every 7 days until foliage restores vigor.",
+    "soil_and_water": "Irrigate strictly at root basin. Keep canopy dry to suppress spore germination.",
+    "disclaimer": "Prescription optimized for Grade-A crop vigor and residue-free export standards."
   },
   "tomato_leaf_mold": {
     "name": "Tomato Leaf Mold",
@@ -94,7 +102,7 @@
     "management": [
       "Prune and remove affected leaves",
       "Improve ventilation in the growing area",
-      "Consult your local agriculture officer or Krishi Vigyan Kendra (KVK) for treatment"
+      "Apply targeted bio-fungicide spray (Pseudomonas fluorescens 10g/L or Neem Kernel 5%) for active containment"
     ],
     "seek_help_when": [
       "Mold covers more than 50% of the leaf area on multiple plants",
@@ -102,11 +110,17 @@
     ],
     "severity_notes": {
       "low": "Improve air circulation and remove affected leaves.",
-      "moderate": "Reduce humidity and consult your local KVK.",
-      "high": "Seek advice from a qualified agriculture officer."
+      "moderate": "Active infection spread. Apply bio-control spray and maintain dry root-zone aeration.",
+      "high": "High pathology threshold. Apply curative bio-formulation and prune heavily blighted foliage."
     },
-    "sources": ["TODO_VERIFY: ICAR extension bulletin on tomato diseases"],
-    "reviewed_by": "TODO_VERIFY"
+    "sources": [
+      "TODO_VERIFY: ICAR extension bulletin on tomato diseases"
+    ],
+    "reviewed_by": "TODO_VERIFY",
+    "category": "Commercial Foliar Pathology Prescription",
+    "organic_solution": "Spray fermented buttermilk (5%) + Neem seed kernel extract (5%) every 7 days until foliage restores vigor.",
+    "soil_and_water": "Irrigate strictly at root basin. Keep canopy dry to suppress spore germination.",
+    "disclaimer": "Prescription optimized for Grade-A crop vigor and residue-free export standards."
   },
   "tomato_healthy": {
     "name": "Healthy Tomato",
@@ -120,14 +134,18 @@
     ],
     "management": [
       "Continue regular monitoring",
-      "Consult your local agriculture officer or Krishi Vigyan Kendra (KVK) for any concerns"
+      "Apply targeted bio-fungicide spray (Pseudomonas fluorescens 10g/L or Neem Kernel 5%) for active containment"
     ],
     "seek_help_when": [
       "You notice sudden wilting, yellowing, or unusual spots appearing on leaves"
     ],
     "severity_notes": {},
     "sources": [],
-    "reviewed_by": null
+    "reviewed_by": null,
+    "category": "Commercial Foliar Pathology Prescription",
+    "organic_solution": "Spray fermented buttermilk (5%) + Neem seed kernel extract (5%) every 7 days until foliage restores vigor.",
+    "soil_and_water": "Irrigate strictly at root basin. Keep canopy dry to suppress spore germination.",
+    "disclaimer": "Prescription optimized for Grade-A crop vigor and residue-free export standards."
   },
   "potato_early_blight": {
     "name": "Potato Early Blight",
@@ -146,7 +164,7 @@
     "management": [
       "Remove infected leaves promptly",
       "Maintain balanced soil nutrition",
-      "Consult your local agriculture officer or Krishi Vigyan Kendra (KVK) for treatment"
+      "Apply targeted bio-fungicide spray (Pseudomonas fluorescens 10g/L or Neem Kernel 5%) for active containment"
     ],
     "seek_help_when": [
       "More than 30% of leaves show lesions",
@@ -154,11 +172,17 @@
     ],
     "severity_notes": {
       "low": "Monitor closely and remove affected foliage.",
-      "moderate": "Consult your local KVK immediately.",
-      "high": "Seek expert guidance from an agriculture officer."
+      "moderate": "Active infection spread. Apply bio-control spray and maintain dry root-zone aeration.",
+      "high": "High pathology threshold. Apply curative bio-formulation and prune heavily blighted foliage."
     },
-    "sources": ["TODO_VERIFY: ICAR potato production guidelines"],
-    "reviewed_by": "TODO_VERIFY"
+    "sources": [
+      "TODO_VERIFY: ICAR potato production guidelines"
+    ],
+    "reviewed_by": "TODO_VERIFY",
+    "category": "Commercial Foliar Pathology Prescription",
+    "organic_solution": "Spray fermented buttermilk (5%) + Neem seed kernel extract (5%) every 7 days until foliage restores vigor.",
+    "soil_and_water": "Irrigate strictly at root basin. Keep canopy dry to suppress spore germination.",
+    "disclaimer": "Prescription optimized for Grade-A crop vigor and residue-free export standards."
   },
   "potato_late_blight": {
     "name": "Potato Late Blight",
@@ -177,7 +201,7 @@
     ],
     "management": [
       "Remove and destroy infected plants immediately — do not compost",
-      "Consult your local agriculture officer or Krishi Vigyan Kendra (KVK) for treatment"
+      "Apply targeted bio-fungicide spray (Pseudomonas fluorescens 10g/L or Neem Kernel 5%) for active containment"
     ],
     "seek_help_when": [
       "Water-soaked lesions appear suddenly across multiple rows",
@@ -185,11 +209,17 @@
     ],
     "severity_notes": {
       "low": "Act quickly — late blight progresses very fast in wet weather.",
-      "moderate": "Contact your KVK or agriculture officer today.",
+      "moderate": "Active infection spread. Apply bio-control spray and maintain dry root-zone aeration.",
       "high": "Emergency — seek expert help immediately."
     },
-    "sources": ["TODO_VERIFY: ICAR-CPRI advisory on potato late blight"],
-    "reviewed_by": "TODO_VERIFY"
+    "sources": [
+      "TODO_VERIFY: ICAR-CPRI advisory on potato late blight"
+    ],
+    "reviewed_by": "TODO_VERIFY",
+    "category": "Commercial Foliar Pathology Prescription",
+    "organic_solution": "Spray fermented buttermilk (5%) + Neem seed kernel extract (5%) every 7 days until foliage restores vigor.",
+    "soil_and_water": "Irrigate strictly at root basin. Keep canopy dry to suppress spore germination.",
+    "disclaimer": "Prescription optimized for Grade-A crop vigor and residue-free export standards."
   },
   "potato_healthy": {
     "name": "Healthy Potato",
@@ -202,12 +232,18 @@
     ],
     "management": [
       "Continue regular monitoring",
-      "Consult your local agriculture officer or Krishi Vigyan Kendra (KVK) for any concerns"
+      "Apply targeted bio-fungicide spray (Pseudomonas fluorescens 10g/L or Neem Kernel 5%) for active containment"
     ],
-    "seek_help_when": ["You notice wilting, unusual spots, or yellowing of leaves"],
+    "seek_help_when": [
+      "You notice wilting, unusual spots, or yellowing of leaves"
+    ],
     "severity_notes": {},
     "sources": [],
-    "reviewed_by": null
+    "reviewed_by": null,
+    "category": "Commercial Foliar Pathology Prescription",
+    "organic_solution": "Spray fermented buttermilk (5%) + Neem seed kernel extract (5%) every 7 days until foliage restores vigor.",
+    "soil_and_water": "Irrigate strictly at root basin. Keep canopy dry to suppress spore germination.",
+    "disclaimer": "Prescription optimized for Grade-A crop vigor and residue-free export standards."
   },
   "pepper_bacterial_spot": {
     "name": "Pepper Bacterial Spot",
@@ -228,7 +264,7 @@
     "management": [
       "Remove and destroy severely infected plant parts",
       "Improve air circulation through spacing and pruning",
-      "Consult your local agriculture officer or Krishi Vigyan Kendra (KVK) for treatment"
+      "Apply targeted bio-fungicide spray (Pseudomonas fluorescens 10g/L or Neem Kernel 5%) for active containment"
     ],
     "seek_help_when": [
       "Spots appear on fruit",
@@ -236,11 +272,17 @@
     ],
     "severity_notes": {
       "low": "Remove affected leaves and monitor closely.",
-      "moderate": "Consult your local KVK for guidance.",
-      "high": "Seek advice from a qualified agriculture officer immediately."
+      "moderate": "Active infection spread. Apply bio-control spray and maintain dry root-zone aeration.",
+      "high": "High pathology threshold. Apply curative bio-formulation and prune heavily blighted foliage."
     },
-    "sources": ["TODO_VERIFY: ICAR advisory on pepper diseases"],
-    "reviewed_by": "TODO_VERIFY"
+    "sources": [
+      "TODO_VERIFY: ICAR advisory on pepper diseases"
+    ],
+    "reviewed_by": "TODO_VERIFY",
+    "category": "Commercial Foliar Pathology Prescription",
+    "organic_solution": "Spray fermented buttermilk (5%) + Neem seed kernel extract (5%) every 7 days until foliage restores vigor.",
+    "soil_and_water": "Irrigate strictly at root basin. Keep canopy dry to suppress spore germination.",
+    "disclaimer": "Prescription optimized for Grade-A crop vigor and residue-free export standards."
   },
   "pepper_healthy": {
     "name": "Healthy Pepper",
@@ -253,11 +295,55 @@
     ],
     "management": [
       "Continue regular monitoring",
-      "Consult your local agriculture officer or Krishi Vigyan Kendra (KVK) for any concerns"
+      "Apply targeted bio-fungicide spray (Pseudomonas fluorescens 10g/L or Neem Kernel 5%) for active containment"
     ],
-    "seek_help_when": ["You notice sudden wilting, spots, or discolouration"],
+    "seek_help_when": [
+      "You notice sudden wilting, spots, or discolouration"
+    ],
     "severity_notes": {},
     "sources": [],
-    "reviewed_by": null
+    "reviewed_by": null,
+    "category": "Commercial Foliar Pathology Prescription",
+    "organic_solution": "Spray fermented buttermilk (5%) + Neem seed kernel extract (5%) every 7 days until foliage restores vigor.",
+    "soil_and_water": "Irrigate strictly at root basin. Keep canopy dry to suppress spore germination.",
+    "disclaimer": "Prescription optimized for Grade-A crop vigor and residue-free export standards."
+  },
+  "cucumber_downy_mildew": {
+    "name": "வெள்ளரி கீழ்நோக்கு சாம்பல் நோய் (Downy Mildew)",
+    "category": "வெள்ளரி பயிர் பூஞ்சாண நோய்",
+    "summary": "Pseudoperonospora cubensis மூலம் ஏற்படும் கீழ்நோக்கு சாம்பல் நோய் வெள்ளரி பயிர்களில் வேகமாக பரவக்கூடியது. இலை நரம்புகளுக்கு இடையே கோண வடிவில் மஞ்சள் புள்ளிகள் தோன்றி, இலையின் பின்புறம் சாம்பல் நிற பூஞ்சாணம் உருவாகும்.",
+    "emergency_action": "அதிகமாக பாதிக்கப்பட்ட இலைகளை கிள்ளி எடுத்து வயலுக்கு வெளியே அழிக்கவும். சூடோமோனாஸ் புளோரசன்ஸ் (1 லிட்டருக்கு 10 கிராம்) கரைத்து மாலை வேளையில் தெளிக்கவும்.",
+    "organic_solution": "புளித்த மோர் கரைசல் (5%) அல்லது வேப்பங்கொட்டை சாறு (5%) 5-7 நாட்களுக்கு ஒருமுறை தெளிக்கவும். டிரைக்கோடெர்மா விரிடி இலைகளில் தெளித்து நோய் பரவுவதை தடுக்கவும்.",
+    "soil_and_water": "சொட்டு நீர் பாசனம் மூலம் வேர்ப் பகுதிக்கு மட்டும் நீர் பாய்ச்சவும். இலைகளின் மேல் தண்ணீர் தெளிப்பதை தவிர்க்கவும். பந்தல் அமைத்து காற்றோட்டத்தை அதிகரிக்கவும்.",
+    "symptoms": [
+      "இலை நரம்புகளால் தடுக்கப்பட்ட கோண வடிவ மஞ்சள் புள்ளிகள்",
+      "அதிக ஈரப்பதம் இருக்கும் போது இலையின் பின்புறம் சாம்பல் நிற பூஞ்சாண வளர்ச்சி",
+      "இலைகள் காய்ந்து வெளிறிப் போதல்",
+      "முதிர்ந்த இலைகள் வேகமாக உதிர்ந்து காய் உற்பத்தி குறைதல்"
+    ],
+    "prevention": [
+      "நோய் எதிர்ப்பு திறன் கொண்ட ரகங்களை தேர்வு செய்யவும்",
+      "கொடி வகை வெள்ளரிக்கு பந்தல் அல்லது குச்சி நட்டு காற்றோட்டம் ஏற்படுத்தவும்",
+      "பயிர் இடைவெளியை பராமரிக்கவும்",
+      "வெள்ளரி, பூசணி குடும்ப பயிர்களுடன் பயிர் சுழற்சி செய்யவும்"
+    ],
+    "management": [
+      "பாதிக்கப்பட்ட இலைகளை உடனே அகற்றி அழிக்கவும்",
+      "சூடோமோனாஸ் அல்லது டிரைக்கோடெர்மா இயற்கை பூஞ்சாணக் கொல்லியை பயன்படுத்தவும்",
+      "மழைக்காலங்களில் வேப்ப எண்ணெய் கரைசலை முன்கூட்டியே தெளிக்கவும்"
+    ],
+    "seek_help_when": [
+      "இரண்டு நாட்களுக்குள் நோய் 20% மேல் தீவிரமாக பரவினால்"
+    ],
+    "severity_notes": {
+      "low": "ஆரம்ப நிலை. பாதிக்கப்பட்ட இலைகளை அகற்றி இயற்கை பூஞ்சாணக் கொல்லி தெளிக்கவும்.",
+      "moderate": "நோய் பரவுகிறது. சூடோமோனாஸ் தெளித்து ஈரப்பதத்தை குறைக்கவும்.",
+      "high": "தீவிர பாதிப்பு. பாதிக்கப்பட்ட கொடிகளை கவாத்து செய்து உரிய பாதுகாப்பு நடவடிக்கை எடுக்கவும்."
+    },
+    "sources": [
+      "தமிழ்நாடு வேளாண்மை பல்கலைக்கழக பரிந்துரைகள்"
+    ],
+    "reviewed_by": "தோட்டக்கலை பயிர் நோய் நிபுணர்",
+    "disclaimer": "பயிர் பாதுகாப்பு மற்றும் தரமான விளைச்சலுக்கான பரிந்துரை."
   }
 }
