@@ -10,7 +10,13 @@
 > **Status:** Production-Ready MVP  
 > **Core Principle:** AI-assisted screening and decision-support tool — **NOT** a guaranteed diagnosis or a chemical prescription service.
 
-## Key Features
+<p align="center"><picture><source media="(max-width: 600px)" srcset=".github/readme/short-phone.webp"><img src=".github/readme/short.webp" width="100%" alt="Indian farmers lack quick access to crop disease screening. Take a photo of a leaf; the app finds the crop by itself. Screens for disease, pests and nutrient problems. In Tamil and English. A screening aid, not a diagnosis."></picture></p>
+
+<h3><picture><source media="(max-width: 600px)" srcset=".github/readme/title-1-phone.webp"><img src=".github/readme/title-1.webp" width="100%" alt="A look inside"></picture></h3>
+
+<p align="center"><img src=".github/readme/look.webp" width="100%" alt="AgriGuard home page"></p>
+
+<h3><picture><source media="(max-width: 600px)" srcset=".github/readme/title-2-phone.webp"><img src=".github/readme/title-2.webp" width="100%" alt="Key Features"></picture></h3>
 
 1. **📱 Mobile-First 360px PWA Interface:**
    - Designed specifically for low-end smartphones on rural 2G/3G/4G connections.
@@ -45,9 +51,19 @@
    - Anyone can create their own account (Name, Email, Password) directly in the app.
    - Each user gets a private scan history, with authentication and image storage handled by Supabase.
 
-## Try It Live
+<h3><picture><source media="(max-width: 600px)" srcset=".github/readme/title-3-phone.webp"><img src=".github/readme/title-3.webp" width="100%" alt="Try It Live"></picture></h3>
 
 👉 **[agriguard-two-phi.vercel.app](https://agriguard-two-phi.vercel.app)**: open it on your phone, create an account, and scan a leaf.
+
+<h3><picture><source media="(max-width: 600px)" srcset=".github/readme/title-4-phone.webp"><img src=".github/readme/title-4.webp" width="100%" alt="AI Safety &amp; Regulatory Compliance"></picture></h3>
+
+AgriGuard strictly adheres to safety boundaries:
+1. **Advisories contain ZERO chemical prescriptions or dosages** to prevent improper pesticide use.
+2. **Every report directs farmers to their nearest Krishi Vigyan Kendra (KVK)** or state agricultural officer.
+3. **Low-confidence or ambiguous scans withhold disease names** and advise re-taking the photo in natural light.
+4. **Severity ratings are explicitly labelled as "AI estimates"**.
+
+<h3><picture><source media="(max-width: 600px)" srcset=".github/readme/title-5-phone.webp"><img src=".github/readme/title-5.webp" width="100%" alt="For developers"></picture></h3>
 
 <details>
 <summary><b>Quickstart Guide</b></summary>
@@ -174,14 +190,6 @@ AgriGuard/
 ```
 
 </details>
-
-## AI Safety & Regulatory Compliance
-
-AgriGuard strictly adheres to safety boundaries:
-1. **Advisories contain ZERO chemical prescriptions or dosages** to prevent improper pesticide use.
-2. **Every report directs farmers to their nearest Krishi Vigyan Kendra (KVK)** or state agricultural officer.
-3. **Low-confidence or ambiguous scans withhold disease names** and advise re-taking the photo in natural light.
-4. **Severity ratings are explicitly labelled as "AI estimates"**.
 
 ---
 
