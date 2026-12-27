@@ -1,13 +1,16 @@
-# 🌾 AgriGuard (அக்ரிகார்ட்)
+<p align="center"><img src=".github/readme/banner.webp" width="100%" alt="AgriGuard: A second look at every leaf"></p>
+
+<p align="center"><a href="https://agriguard.vercel.app"><img src=".github/readme/live.webp" width="290" alt="Open the live site"></a></p>
+
+**AgriGuard (அக்ரிகார்ட்)**
+
 ### AI Crop Disease Detection & Field Monitoring for Smallholder Indian Farmers
 
 > **Hackathon Theme:** *"Samriddh Annadata, Samriddh Bharat"*  
 > **Status:** Production-Ready MVP  
 > **Core Principle:** AI-assisted screening and decision-support tool — **NOT** a guaranteed diagnosis or a chemical prescription service.
 
----
-
-## 🌟 Key Features
+## Key Features
 
 1. **📱 Mobile-First 360px PWA Interface:**
    - Designed specifically for low-end smartphones on rural 2G/3G/4G connections.
@@ -42,21 +45,16 @@
    - Anyone can create their own account (Name, Email, Password) directly in the app.
    - Each user gets a private scan history, with authentication and image storage handled by Supabase.
 
----
-
-## 🌐 Try It Live
+## Try It Live
 
 👉 **[agriguard.vercel.app](https://agriguard.vercel.app)**: open it on your phone, create an account, and scan a leaf.
 
----
-
-## 🚀 Quickstart Guide
+<details>
+<summary><b>Quickstart Guide</b></summary>
 
 ### Prerequisites
 - Python 3.11+
 - Node.js 18+ and npm
-
----
 
 ### 1. Backend Setup
 
@@ -81,8 +79,6 @@ py -3.11 -m uvicorn app.main:app --host 0.0.0.0 --port 8000 --reload
 > Password: `Demo1234!`  
 > IoT Device Key: `agriguard-esp32-key-demo`
 
----
-
 ### 2. Frontend Setup
 
 ```bash
@@ -101,8 +97,6 @@ npm start
 
 Visit **`http://localhost:3000`** in your browser (or use DevTools mobile responsive mode at **360px** width).
 
----
-
 ### 3. IoT Simulator (Optional)
 
 In a separate terminal, seed a 24-hour sensor telemetry curve for the dashboard and field monitoring views:
@@ -117,9 +111,10 @@ To continuously stream telemetry every 10 seconds:
 py -3.11 scripts/fake_sensor.py --interval 10
 ```
 
----
+</details>
 
-## 🧪 Testing & Verification
+<details>
+<summary><b>Testing & Verification</b></summary>
 
 Run the comprehensive automated test suite (25 tests covering quality checks, confidence gating, severity estimation, chemical safety verification, IoT telemetry, and comparison):
 
@@ -140,9 +135,10 @@ cd frontend
 npx playwright test
 ```
 
----
+</details>
 
-## 📂 Repository Layout
+<details>
+<summary><b>Repository Layout</b></summary>
 
 ```
 AgriGuard/
@@ -177,12 +173,21 @@ AgriGuard/
 └── .env.example              # Sample environment configuration
 ```
 
----
+</details>
 
-## ⚖️ AI Safety & Regulatory Compliance
+## AI Safety & Regulatory Compliance
 
 AgriGuard strictly adheres to safety boundaries:
 1. **Advisories contain ZERO chemical prescriptions or dosages** to prevent improper pesticide use.
 2. **Every report directs farmers to their nearest Krishi Vigyan Kendra (KVK)** or state agricultural officer.
 3. **Low-confidence or ambiguous scans withhold disease names** and advise re-taking the photo in natural light.
 4. **Severity ratings are explicitly labelled as "AI estimates"**.
+
+---
+
+<p align="center">
+  <a href="https://github.com/Amulpappu"><img src=".github/readme/more.webp" width="290" alt="More projects by Lohith"></a>
+  <a href="https://lohith-portfolio-ten.vercel.app"><img src=".github/readme/portfolio.webp" width="290" alt="See my portfolio"></a>
+</p>
+
+<p align="center">Built by <b>Lohith K</b>, B.E. CSE (Cyber Security) student at Rathinam Technical Campus. <a href="https://www.linkedin.com/in/lohith-k-b1331a3a8">LinkedIn</a></p>
