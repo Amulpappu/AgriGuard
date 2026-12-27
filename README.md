@@ -1,6 +1,6 @@
 <p align="center"><img src=".github/readme/banner.webp" width="100%" alt="AgriGuard: A second look at every leaf"></p>
 
-<p align="center"><a href="https://agriguard.vercel.app"><img src=".github/readme/live.webp" width="290" alt="Open the live site"></a></p>
+<p align="center"><a href="https://agriguard-two-phi.vercel.app"><img src=".github/readme/live.webp" width="290" alt="Open the live site"></a></p>
 
 **AgriGuard (அக்ரிகார்ட்)**
 
@@ -40,14 +40,14 @@
    - ESP32 hardware firmware with capacitive soil moisture sensor and DHT22.
    - Realistic Python simulator (`scripts/fake_sensor.py`) providing day/night telemetry curves.
 7. **☁️ Cloud Deployed (Vercel + Supabase):**
-   - Live at **[agriguard.vercel.app](https://agriguard.vercel.app)**, so anyone can use it on mobile or PC with no install.
+   - Live at **[agriguard-two-phi.vercel.app](https://agriguard-two-phi.vercel.app)**, so anyone can use it on mobile or PC with no install.
 8. **👥 Multi-Tenant Accounts & Isolated Storage:**
    - Anyone can create their own account (Name, Email, Password) directly in the app.
    - Each user gets a private scan history, with authentication and image storage handled by Supabase.
 
 ## Try It Live
 
-👉 **[agriguard.vercel.app](https://agriguard.vercel.app)**: open it on your phone, create an account, and scan a leaf.
+👉 **[agriguard-two-phi.vercel.app](https://agriguard-two-phi.vercel.app)**: open it on your phone, create an account, and scan a leaf.
 
 <details>
 <summary><b>Quickstart Guide</b></summary>

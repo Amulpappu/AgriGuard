@@ -66,4 +66,4 @@ Your project **[Amulpappu's Project](https://supabase.com/dashboard/project/hfvd
    | `NEXT_PUBLIC_SUPABASE_ANON_KEY` | *(From Supabase Project Settings ➔ API)* |
    | `BACKEND_API_URL` | *(Your backend public URL or Cloudflare tunnel URL)* |
 
-5. Click **Deploy**. Vercel will build and assign you a global production URL (e.g., `https://agriguard.vercel.app`) with automatic HTTPS and CI/CD on every `git push`!
+5. Click **Deploy**. Vercel will build and assign you a global production URL (e.g., `https://agriguard-two-phi.vercel.app`) with automatic HTTPS and CI/CD on every `git push`!
